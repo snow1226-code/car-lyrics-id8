@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "build": {
+        "args": [
+          "{id}",
+          "--target-hmi",
+          "ID8"
+        ],
+        "output": "apps/_ports/arefahmad-idrive8/dist/{id}@{version}.tgz",
+        "python": "apps/_ports/arefahmad-idrive8/kit/tools/build.py",
+        "sdk": "apps/_ports/arefahmad-idrive8/oap-sdk",
+        "shared": [
+          "apps/_ports/arefahmad-idrive8/kit/runtime",
+          "apps/_ports/arefahmad-idrive8/kit/platform",
+          "apps/_ports/arefahmad-idrive8/kit/tools/build.py",
+          "apps/_ports/arefahmad-idrive8/kit/tools/pack_data.py",
+          "apps/_ports/arefahmad-idrive8/kit/tools/localize.py",
+          "apps/_ports/arefahmad-idrive8/kit/tools/locale-revisions.json",
+          "apps/_ports/arefahmad-idrive8/kit/tools/oapgen",
+          "apps/_ports/arefahmad-idrive8/LICENSE",
+          "apps/_ports/arefahmad-idrive8/kit/LICENSE.idrive7-apps",
+          "apps/_ports/arefahmad-idrive8/kit/LICENSE.nickgcode",
+          "apps/_ports/arefahmad-idrive8/kit/LICENSE.alexpereap",
+          "apps/_ports/arefahmad-idrive8/kit/NOTICE.AQ-ID8",
+          "apps/_ports/arefahmad-idrive8/PORT.json"
+        ]
+      },
+      "description": "Synced lyrics for whatever the car plays: Apple Music over CarPlay, Bluetooth or USB, no Spotify needed. A full-screen page drawn like Apple Music's: the album art blurred behind, the cover and a progress line on the left, and the lyrics gliding line by line on the right, timed to the song from the car's own clock. Lyrics from LRCLIB, artwork from Apple's iTunes search. A Probe tab shows what the car reports. Read-only toward the car. Needs internet through the Store's uplink.",
+      "icon": "icon.png",
+      "id": "aref_carlyrics",
+      "kind": "app",
+      "manifest": "app.json",
+      "mguHmi": [
+        "ID8"
+      ],
+      "mguNeeds": [
+        "renderer"
+      ],
+      "path": "apps/_ports/arefahmad-idrive8/apps/aref_carlyrics",
+      "requires": {
+        "mgu-render": "0.6.24"
+      },
+      "title": "Car Lyrics",
+      "version": "0.3.10"
+    }
+  ]
+}
