@@ -1,6 +1,6 @@
 # Car Lyrics 0.3.10 — iDrive 8 workaround / solución para ID8
 
-**Community workaround (unofficial).** A community member confirmed installation on an iDrive 8 system. Runtime lyrics synchronization and compatibility with other vehicles have not yet been verified.
+**Community workaround (unofficial).** A community member confirmed successful installation and that lyrics work on an iDrive 8 system. Compatibility with other vehicles and detailed synchronization accuracy have not yet been independently verified.
 
 ## Who this helps
 
@@ -41,14 +41,14 @@ The upstream build script already supports this flag. The on-unit updater still 
 
 - Original source blobs and published repository files verified by Git SHA-1.
 - Catalog paths and explicit ID8 target selection checked.
-- Successful installation reported on an iDrive 8 system.
-- Not yet verified: actual lyrics synchronization, regression testing of other installed apps, or other head-unit configurations.
+- Successful installation and working lyrics confirmed by a community member on iDrive 8.
+- Not yet verified: detailed timing accuracy, regression testing of other installed apps, or other head-unit configurations.
 
 ## Español
 
 Si Car Lyrics 0.3.10 falla con el error de 67108864 bytes y el log muestra que falta `--target-hmi ID8`, este repositorio ofrece una solución específica para iDrive 8.
 
-Con el vehículo estacionado, abre MGU Store → Sources → Add source, agrega `snow1226-code/car-lyrics-id8`, rama **main**, y selecciona Car Lyrics desde nuestra fuente. No borres tus otras fuentes ni aceptes cambios inesperados de componentes compartidos. La instalación fue confirmada en un sistema iDrive 8; todavía falta validar las letras y otros vehículos.
+Con el vehículo estacionado, abre MGU Store → Sources → Add source, agrega `snow1226-code/car-lyrics-id8`, rama **main**, y selecciona Car Lyrics desde nuestra fuente. No borres tus otras fuentes ni aceptes cambios inesperados de componentes compartidos. La instalación y el funcionamiento de las letras fueron confirmados por un usuario de iDrive 8. Todavía falta validar otros vehículos y realizar pruebas adicionales.
 
 ## Credits / créditos
 
